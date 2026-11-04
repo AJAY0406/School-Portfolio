@@ -147,3 +147,5 @@ Learning today. Building tomorrow.
 
 - **Data Visualization with Python** — Cognitive Class / IBM Developer Skills Network (October 30, 2026)
 - **Node.js: Testing and Code Quality** — LinkedIn Learning (November 25, 2025)
+
+LinkedIn: https://www.linkedin.com/in/adrian-joseph-gatchalian-852724443/
