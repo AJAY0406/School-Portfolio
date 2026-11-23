@@ -153,3 +153,6 @@ LinkedIn: https://www.linkedin.com/in/adrian-joseph-gatchalian-852724443/
 ### Verified digital badges
 
 [View my Credly profile](https://www.credly.com/users/adrian-joseph-gatchalian)
+
+
+The certifications section displays one certificate at a time with Previous/Next navigation and synchronized details.

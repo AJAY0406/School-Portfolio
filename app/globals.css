@@ -118,3 +118,46 @@ body::before{content:"";position:fixed;inset:-18%;z-index:-1;pointer-events:none
 .credly-link { display:inline-flex; align-items:center; gap:9px; margin-top:22px; padding:12px 17px; border:1px solid currentColor; border-radius:999px; font-size:.87rem; font-weight:650; text-decoration:none; transition:transform .22s ease, background-color .22s ease, color .22s ease; }
 .credly-link:hover { transform:translateY(-3px); background:#171717; color:#fff; }
 @media (prefers-reduced-motion:reduce) { .credly-link { transition:none; } .credly-link:hover { transform:none; } }
+
+/* Single-certificate carousel */
+.certificate-carousel{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:22px;align-items:stretch;margin-bottom:24px}
+.certificate-carousel-visual{min-width:0;animation:certFade .38s ease both}
+.certificate-carousel-image{width:100%;height:100%;min-height:310px;display:flex;align-items:center;justify-content:center;background:#f4f4f4;border-radius:16px;overflow:hidden;position:relative;cursor:zoom-in}
+.certificate-carousel-image img{width:100%;height:100%;max-height:440px;object-fit:contain;display:block}
+.certificate-carousel-details{min-width:0;padding:26px;border:1px solid #363636;border-radius:16px;display:flex;flex-direction:column;animation:certFade .38s ease both}
+.certificate-carousel-count{font-size:11px;letter-spacing:.16em;color:#aaa}
+.certificate-carousel-details h3{font-size:clamp(22px,2.8vw,35px);line-height:1.18;letter-spacing:-.04em;margin:24px 0 14px}
+.certificate-carousel-issuer{font-size:15px;color:#eee;margin:0 0 8px}
+.certificate-carousel-date{font-size:12px;color:#aaa;margin:0 0 24px}
+.certificate-carousel-description{font-size:14px;line-height:1.7;color:#bcbcbc;margin:0 0 28px}
+.certificate-carousel-controls{display:flex;gap:12px;margin-top:auto;flex-wrap:wrap}
+.certificate-carousel-controls button{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 17px;border:1px solid #555;border-radius:10px;background:transparent;color:#fff;cursor:pointer;transition:background .2s,transform .2s}
+.certificate-carousel-controls button:last-child{background:#f5f5f5;color:#111;border-color:#f5f5f5}
+.certificate-carousel-controls button:hover{transform:translateY(-2px);background:#333}
+.certificate-carousel-controls button:last-child:hover{background:#ddd}
+.certificate-carousel-dots{display:flex;gap:9px;margin-top:22px}
+.certificate-carousel-dots button{width:8px;height:8px;border-radius:50%;background:#666;border:0;padding:0;cursor:pointer;transition:width .2s,background .2s}
+.certificate-carousel-dots button.active{width:25px;border-radius:5px;background:#fff}
+@keyframes certFade{from{opacity:0;transform:translateY(9px)}to{opacity:1;transform:translateY(0)}}
+@media(max-width:760px){.certificate-carousel{grid-template-columns:1fr}.certificate-carousel-image{min-height:230px}.certificate-carousel-details{padding:20px}}
+@media(prefers-reduced-motion:reduce){.certificate-carousel-visual,.certificate-carousel-details{animation:none}.certificate-carousel-controls button,.certificate-carousel-dots button{transition:none}}
+
+/* Navigation arrows sit inside the certificate image box. */
+.certificate-carousel-visual{position:relative;isolation:isolate}
+.certificate-image-arrows{position:absolute;z-index:3;inset:0;display:flex;align-items:center;justify-content:space-between;padding:0 12px;pointer-events:none}
+.certificate-image-arrows button{pointer-events:auto;display:grid;place-items:center;width:46px;height:46px;border:1px solid rgba(255,255,255,.26);border-radius:12px;background:rgba(12,15,22,.76);color:#fff;cursor:pointer;box-shadow:0 5px 20px rgba(0,0,0,.24);backdrop-filter:blur(10px);transition:transform .2s ease,background .2s ease}
+.certificate-image-arrows button:hover{transform:scale(1.08);background:rgba(20,24,32,.95)}
+.certificate-image-arrows button:focus-visible{outline:3px solid #8bbcff;outline-offset:3px}
+@media(max-width:480px){.certificate-image-arrows{padding:0 7px}.certificate-image-arrows button{width:38px;height:38px}}
+@media(prefers-reduced-motion:reduce){.certificate-image-arrows button{transition:none}}
+
+/* Certificate gallery: image with overlaid arrows on the left, synchronized details on the right. */
+@media (min-width: 761px) {
+  .certificate-carousel { grid-template-columns: minmax(0, 1.15fr) minmax(300px, .85fr); align-items:stretch; }
+  .certificate-carousel-details { justify-content:center; }
+  .certificate-carousel-details .certificate-carousel-dots { margin-top:24px; }
+}
+@media (max-width:760px) {
+  .certificate-carousel { grid-template-columns:1fr; }
+  .certificate-carousel-details { padding:22px; }
+}
