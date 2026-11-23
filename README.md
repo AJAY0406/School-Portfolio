@@ -16,7 +16,7 @@
 I'm a Computer Science student specializing in Software Engineering at **FEU Institute of Technology**. I'm developing my programming and software development skills through coursework and hands-on projects. My goal is to become a software engineer who builds efficient, reliable, and user-friendly applications.
 
 - **Program:** Bachelor of Science in Computer Science, major in Software Engineering
-- **Year level:** 3rd Year College
+- **Year level:** 4th Year College
 - **Expected graduation:** 2027
 - **Interests:** Programming, software development, technology, and problem-solving
 
