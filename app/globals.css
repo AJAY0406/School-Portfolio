@@ -113,3 +113,8 @@ body::before{content:"";position:fixed;inset:-18%;z-index:-1;pointer-events:none
 .lightbox-dialog{animation:lightbox-dialog-enter .3s cubic-bezier(.2,.7,.2,1) both}
 @keyframes lightbox-dialog-enter{from{opacity:0;transform:translateY(12px) scale(.975)}to{opacity:1;transform:translateY(0) scale(1)}}
 @media(prefers-reduced-motion:reduce){body::before,.hero::after,.hero h1,.hero-subtitle,.pill .status-dot,.intro-line,.quote-icon{animation:none!important}.tile,.project-image-button .project-image,.project-gallery button,.project-gallery button img,.tags span,.education-icon,.primary-action::after,.project-live::after{transition:none!important}.tile:not(.section-heading-tile):hover,.project-gallery button:hover,.tags span:hover,.education-tile:hover .education-icon{transform:none!important;box-shadow:none!important}}
+
+/* Verified credentials link */
+.credly-link { display:inline-flex; align-items:center; gap:9px; margin-top:22px; padding:12px 17px; border:1px solid currentColor; border-radius:999px; font-size:.87rem; font-weight:650; text-decoration:none; transition:transform .22s ease, background-color .22s ease, color .22s ease; }
+.credly-link:hover { transform:translateY(-3px); background:#171717; color:#fff; }
+@media (prefers-reduced-motion:reduce) { .credly-link { transition:none; } .credly-link:hover { transform:none; } }

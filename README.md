@@ -149,3 +149,7 @@ Learning today. Building tomorrow.
 - **Node.js: Testing and Code Quality** — LinkedIn Learning (November 25, 2025)
 
 LinkedIn: https://www.linkedin.com/in/adrian-joseph-gatchalian-852724443/
+
+### Verified digital badges
+
+[View my Credly profile](https://www.credly.com/users/adrian-joseph-gatchalian)
