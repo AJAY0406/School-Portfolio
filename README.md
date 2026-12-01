@@ -156,3 +156,5 @@ LinkedIn: https://www.linkedin.com/in/adrian-joseph-gatchalian-852724443/
 
 
 The certifications section displays one certificate at a time with Previous/Next navigation and synchronized details.
+
+- View or download the résumé from the introduction section.
