@@ -25,7 +25,7 @@ I'm a Computer Science student specializing in Software Engineering at **FEU Ins
 - Responsive, monochrome card-based layout
 - Smooth scroll-reveal and hover animations, with reduced-motion support
 - About Me, Projects, Skills, Education, Certifications, and Contact sections
-- Project galleries for SmartScreen and OfficeHub
+- Project galleries for SmartScreen and OfficeHub, plus PesoWise
 - **In-page image lightbox:** enlarge screenshots and certificates without leaving the portfolio; navigate with arrows and close with Escape, the X button, or the backdrop
 - Links to project repositories and social profiles
 
@@ -54,6 +54,12 @@ A web-based platform for browsing and purchasing office furniture, equipment, an
 
 **Technologies:** PHP, HTML, CSS, SQL/MySQL  
 **Repository:** [OfficeHub](https://github.com/AJAY0406/OfficeHub)
+
+### PesoWise — Android Personal Finance App
+
+An Android application for transaction tracking, monthly budgets, expense breakdowns, financial reports, and bill reminders.
+
+**Technologies:** Kotlin, Android SDK, XML, Supabase, WorkManager, Gradle.
 
 ## Certifications
 
