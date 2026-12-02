@@ -11,7 +11,7 @@ const profile = {
   email: 'adgatchalian@fit.edu.ph',
   github: 'https://github.com/AJAY0406',
   academicProfile: 'https://paraverse.feutech.edu.ph/briefcase/profile/010023202T',
-  linkedin: 'https://www.linkedin.com/in/adrian-joseph-gatchalian-852724443/',
+  linkedin: 'https://www.linkedin.com/in/adrian-joseph-gatchalian-367b80380/',
   credly: 'https://www.credly.com/users/adrian-joseph-gatchalian',
   facebook: 'https://www.facebook.com/AJ040605',
 };
